@@ -1,0 +1,7 @@
+pybullet
+stable-baselines3[extra]
+gymnasium
+numpy
+opencv-python
+torch
+matplotlib

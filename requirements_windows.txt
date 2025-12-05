@@ -1,0 +1,9 @@
+gymnasium==1.0.0
+numpy>=1.26.4
+opencv-python>=4.10.0
+matplotlib>=3.9.0
+stable-baselines3[extra]>=2.4.0
+# PyTorch for CUDA 11.8 or 12.x (Install command provided in README)
+torch>=2.4.0
+pybullet>=3.2.6
+imageio>=2.34.0
